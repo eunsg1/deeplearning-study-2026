@@ -1,0 +1,27 @@
+exp_id,timestamp,task,method,change,setting,epochs,lr,batch_size,trainable_params,best_val_acc,best_epoch,final_train_loss,final_val_loss,train_sec,model_path
+E0,2026-11-28 15:21,image,resnet_frozen,기준선 (ResNet18 동결),"augment=True, img=128",8,0.001,16,1539,0.9333,3,0.3504,0.3217,4.4,models/E0.pt
+E1,2026-11-28 15:21,image,resnet_finetune,전체 미세조정 (lr 1e-4),"augment=True, img=128",5,0.0001,16,11178051,0.9667,4,0.0696,0.1285,2.2,models/E1.pt
+E2,2026-11-28 15:21,image,resnet_frozen,증강 끄기,"augment=False, img=128",8,0.001,16,1539,0.9167,5,0.2618,0.3164,2.3,models/E2.pt
+E3,2026-11-28 15:21,image,cnn,처음부터 CNN,"augment=True, img=128",15,0.001,16,94083,0.75,13,0.6414,0.6846,4.8,models/E3.pt
+E0,2026-11-28 15:38,image,resnet_frozen,기준선 (ResNet18 동결),"augment=True, img=224",8,0.001,16,1026,0.755,8,0.5208,0.5416,431.8,models/E0.pt
+E0,2026-11-28 15:58,image,resnet_frozen,기준선 (ResNet18 동결),"augment=True, img=224",8,0.001,16,1026,0.755,8,0.5208,0.5416,345.5,models/E0.pt
+E1,2026-11-28 16:15,image,convnext_tiny_frozen,ConvNeXt-Tiny 동결,"augment=True, img=224",8,0.001,16,1538,0.8,7,0.4912,0.4705,387.8,models/E1.pt
+E2,2026-11-28 16:38,image,convnext_small_frozen,ConvNeXt-Small 동결,"augment=True, img=224",8,0.001,16,1538,0.7425,8,0.5496,0.5256,565.1,models/E2.pt
+E0,2026-11-28 19:18,image,convnext_tiny_frozen,기준선 (ConvNeXt-Tiny 동결),"augment=True, img=224",8,0.001,16,1538,0.8,7,0.4912,0.4705,388.0,models/E0.pt
+E1,2026-11-28 20:15,image,convnext_tiny_finetune,ConvNeXt-Tiny 전체 미세조정,"augment=True, img=224",8,0.001,16,27821666,0.5,1,0.696,0.6935,521.2,models/E1.pt
+E2,2026-11-28 20:38,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 1e-4),"augment=True, img=224",8,0.0001,16,27821666,0.9575,4,0.0784,0.2351,514.5,models/E2.pt
+E3,2026-11-28 20:58,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 3e-5),"augment=True, img=224",8,3e-05,16,27821666,0.975,7,0.0296,0.0983,518.5,models/E3.pt
+E0,2026-11-28 21:43,image,convnext_tiny_frozen,기준선 (ConvNeXt-Tiny 동결),"augment=True, img=224",8,0.001,16,1538,0.8,7,0.4912,0.4705,380.7,models/E0.pt
+E1,2026-11-28 21:51,image,convnext_tiny_finetune,ConvNeXt-Tiny 전체 미세조정,"augment=True, img=224",8,0.001,16,27821666,0.5,1,0.696,0.6935,461.5,models/E1.pt
+E2,2026-11-28 21:59,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 1e-4),"augment=True, img=224",8,0.0001,16,27821666,0.9575,4,0.0784,0.2351,461.4,models/E2.pt
+E3,2026-11-28 22:07,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 3e-5),"augment=True, img=224",8,3e-05,16,27821666,0.975,7,0.0296,0.0983,497.2,models/E3.pt
+E4,2026-11-28 23:27,image,convnext_tiny_finetune,"ConvNeXt-Tiny 미세조정 (lr 3e-5, 날짜 분할)","augment=True, img=224",8,3e-05,16,27821666,0.73,3,0.0336,2.0216,475.6,models/E4.pt
+E5,2026-11-28 23:41,image,convnext_tiny_finetune,"ConvNeXt-Tiny 미세조정 (lr 1e-5, 날짜 분할)","augment=True, img=224",8,1e-05,16,27821666,0.7371,4,0.1115,1.3906,483.3,models/E5.pt
+E0,2026-11-29 00:05,image,convnext_tiny_frozen,기준선 (ConvNeXt-Tiny 동결),"augment=True, img=224",8,0.001,16,1538,0.7183,5,0.4805,0.6503,366.5,models/E0.pt
+E1,2026-11-29 00:13,image,convnext_tiny_finetune,ConvNeXt-Tiny 전체 미세조정,"augment=True, img=224",8,0.001,16,27821666,0.5211,1,0.6945,0.6961,468.5,models/E1.pt
+E2,2026-11-29 00:21,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 1e-4),"augment=True, img=224",8,0.0001,16,27821666,0.7207,3,0.0319,2.0135,466.4,models/E2.pt
+E3,2026-11-29 00:29,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 3e-5),"augment=True, img=224",8,3e-05,16,27821666,0.73,3,0.0336,2.0216,474.5,models/E3.pt
+E0,2026-11-29 20:06,image,convnext_tiny_frozen,기준선 (ConvNeXt-Tiny 동결),"augment=True, img=224",8,0.001,16,1538,0.7993,4,0.1223,0.6275,262.8,models/E0.pt
+E1,2026-11-29 20:12,image,convnext_tiny_finetune,ConvNeXt-Tiny 전체 미세조정,"augment=True, img=224",8,0.001,16,27821666,0.7133,8,0.3374,0.6727,332.9,models/E1.pt
+E2,2026-11-29 20:17,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 1e-4),"augment=True, img=224",8,0.0001,16,27821666,0.8961,2,0.0095,0.8687,328.0,models/E2.pt
+E3,2026-11-29 20:23,image,convnext_tiny_finetune,ConvNeXt-Tiny 미세조정 (lr 3e-5),"augment=True, img=224",8,3e-05,16,27821666,0.8925,6,0.0083,0.4857,327.6,models/E3.pt
